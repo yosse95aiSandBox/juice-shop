@@ -34,6 +34,6 @@ void describe('continueCode', () => {
 
     continueCode()(req, res)
     assert.equal(res.json.mock.calls.length, 1)
-    assert.deepEqual(res.json.mock.calls[0].arguments[0], { continueCode: 'yXjv6Z5jWJnzD6a3YvmwPRXK7roAyzHDde2Og19yEN84plqxkMBbLVQrDeoY' })
+    assert.deepEqual(res.json.mock.calls[0].arguments[0], { continueCode: 'KL3ArYacUw69SFGrAQq1MyhpEnCzVDT37obgkd4emxJI5PHlZsjtL2NX8Wuv' })
   })
 })

@@ -120,7 +120,6 @@
     "fs-extra": "11.2.0",
     "glob": "^10.4.5",
     "graceful-fs": "^4.2.11",
-    "hashids": "^2.3.0",
     "hbs": "^4.2.0",
     "helmet": "^4.6.0",
     "html-entities": "^1.4.0",
@@ -153,7 +152,8 @@
     "unzipper": "^0.12.3",
     "winston": "^3.16.0",
     "z85": "^0.0.2",
-    "zod": "^4.4.3"
+    "zod": "^4.4.3",
+    "sqids": "0.3.0"
   },
   "devDependencies": {
     "@cyclonedx/cyclonedx-npm": "^2.0.0||^3.0.0||^4.00",
