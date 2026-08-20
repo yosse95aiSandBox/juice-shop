@@ -187,7 +187,6 @@
     "@types/pug": "^2.0.10",
     "@types/sanitize-html": "^1.27.2",
     "@types/semver": "^7.5.8",
-    "@types/sequelize": "^4.28.20",
     "@types/serve-index": "^1.9.4",
     "@types/supertest": "^7.2.0",
     "@types/swagger-ui-express": "^4.1.6",
@@ -204,7 +203,8 @@
     "supertest": "^7.2.2",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.57.1"
+    "typescript-eslint": "^8.57.1",
+    "@types/sequelize": "^4.28.20"
   },
   "engines": {
     "node": "22 - 26"
