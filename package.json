@@ -142,7 +142,7 @@
     "sanitize-filename": "^1.6.3",
     "sanitize-html": "1.4.2",
     "semver": "^7.6.3",
-    "sequelize": "^6.37.3",
+    "sequelize": "6.37.8",
     "serve-index": "^1.9.1",
     "socket.io": "4.8.1",
     "sqlite3": "^5.1.7",
@@ -203,8 +203,7 @@
     "supertest": "^7.2.2",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.57.1",
-    "@types/sequelize": "^4.28.20"
+    "typescript-eslint": "^8.57.1"
   },
   "engines": {
     "node": "22 - 26"
