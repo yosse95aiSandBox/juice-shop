@@ -179,7 +179,7 @@ function configureApp (app: ReturnType<typeof express>, seq: typeof sequelize) {
   app.use(compression())
 
   /* Bludgeon solution for possible CORS problems: Allow everything! */
-  app.options('*', cors())
+  app.options('/{*splat}', cors())
   app.use(cors())
 
   /* Security middleware */
