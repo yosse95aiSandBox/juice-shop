@@ -1,0 +1,32 @@
+{
+  "schema_version": "4",
+  "transformation": "aws-health-lifecycle-analysis",
+  "status": "COMPLETE",
+  "analysis_date": "2026-12-15",
+  "metadata": {
+    "code_links": {
+      "confirmed": 0,
+      "likely": 0,
+      "not_linked": 0
+    },
+    "health": {
+      "state": "not needed",
+      "reason": "no finding"
+    },
+    "candidates": {
+      "total": 0,
+      "kept": 0,
+      "dropped": 0,
+      "comments_skipped": 0
+    },
+    "versions_found": [],
+    "unresolved_references": [],
+    "skipped_dirs": [],
+    "dates_last_checked": {
+      "LAMBDA": "2026-11-16",
+      "EKS": "2026-11-11",
+      "ELASTICBEANSTALK": "2026-11-13"
+    }
+  },
+  "findings": []
+}
