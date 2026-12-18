@@ -6,8 +6,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 FROM node:20.19.2-bookworm AS builder
 
 WORKDIR /juice-shop
-COPY package*.json ./
-RUN npm ci --ignore-scripts
+COPY package.json package-lock.json ./
+COPY frontend/package.json frontend/package-lock.json ./frontend/
+RUN npm ci --ignore-scripts && cd frontend && npm ci --ignore-scripts
 COPY . .
 RUN npm run build && npm prune --production
 
