@@ -5,8 +5,7 @@
 
 import { environment } from '../../../src/environments/environment'
 import { Injectable, NgZone, inject } from '@angular/core'
-import io from 'socket.io-client'
-type Socket = ReturnType<typeof io>
+import { io, type Socket } from 'socket.io-client'
 
 @Injectable({
   providedIn: 'root'
